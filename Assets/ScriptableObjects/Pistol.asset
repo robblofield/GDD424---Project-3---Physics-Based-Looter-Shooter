@@ -13,10 +13,12 @@ MonoBehaviour:
   m_Name: Pistol
   m_EditorClassIdentifier: 
   artworkPrefab: {fileID: 8394873876234812551, guid: 88c5d785a219bd543b739083aab14a78, type: 3}
-  muzzleEffect: {fileID: 0}
-  firingSound: {fileID: 0}
-  chamberSound: {fileID: 0}
+  projectilePrefab: {fileID: 698586686829119553, guid: f047e48c1d9d0e943827ecb0bf46aa03, type: 3}
+  muzzleEffect: {fileID: 3077214377979317285, guid: 99316f10fcad2934bb4afc1a80dccb1d, type: 3}
+  firingSound: {fileID: 8300000, guid: c53d4c64c7d35424da92360c4fcbf444, type: 3}
+  chamberSound: {fileID: 8300000, guid: 210093195c18e2b4694def84c415269f, type: 3}
   fireRate: 5
-  projectileForce: 2
+  projectileForce: 50
+  projectileCount: 1
   projectileSpread: 2
   ammoCount: 6
