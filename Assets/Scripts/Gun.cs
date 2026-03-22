@@ -58,11 +58,6 @@ public class Gun : MonoBehaviour
         muzzleEffectPrefab = def.muzzleEffect;
 
         InjectArtwork();
-
-        if (audioSource != null && chamberSound != null)
-        {
-            audioSource.PlayOneShot(chamberSound);
-        }
     }
 
     public void AttachToPlayer(Transform gunSlot)
